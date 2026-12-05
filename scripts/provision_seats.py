@@ -20,7 +20,7 @@ import urllib.request
 
 BAND_BASE_URL = os.environ.get("BAND_BASE_URL", "https://app.band.ai").rstrip("/")
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
-DEFAULT_USER_KEY = "band_u_1790462199_Z-2ei3dRRTzYmViTyE6NUEmrGVbrO9Bb"
+DEFAULT_USER_KEY = ""
 
 SEATS = [
     {
