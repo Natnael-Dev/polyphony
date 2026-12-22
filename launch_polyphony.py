@@ -30,7 +30,7 @@ import urllib.error
 import urllib.request
 
 BAND_BASE_URL = os.environ.get("BAND_BASE_URL", "https://app.band.ai").rstrip("/")
-DEFAULT_USER_KEY = "band_u_1790462199_Z-2ei3dRRTzYmViTyE6NUEmrGVbrO9Bb"
+DEFAULT_USER_KEY = ""
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 
 WORKSPACE_DIR = os.path.abspath(os.path.dirname(__file__))
@@ -129,7 +129,7 @@ def run_preflight() -> dict:
     user_api_key = os.environ.get("BAND_USER_API_KEY", "").strip() or DEFAULT_USER_KEY
     if not user_api_key:
         raise ValueError("BAND_USER_API_KEY is not set.")
-    print(f"  [+] BAND Platform Key: Authenticated (Key ID: {user_api_key[:12]}...)")
+    print("  [+] BAND Platform Key: Authenticated")
 
     print("\n✅ PREFLIGHT SUCCESSFUL: ALL SYSTEMS ARMED AND READY.")
     print("================================================================================\n")
